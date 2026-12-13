@@ -3,7 +3,7 @@
 
 package:
   name: r-x13binary
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 69b2114ce3a429009aeb13cb575d162eadc4625637ce2e5734843f09ab4480bc
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
